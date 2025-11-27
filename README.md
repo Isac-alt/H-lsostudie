@@ -1,2 +1,2 @@
-# H-lsostudie
+# Hälsostudie
 Inlämningsuppgift, Hälsostudie
